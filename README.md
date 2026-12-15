@@ -4,7 +4,7 @@ End-to-end relational database design, SQL data analysis, and Business Intellige
 
 ## Project Overview & Dataset
 - **Scale:** **81,176** daily air quality records across **37 cities** and **54 monitoring stations** (`2014-01-01` to `2025-12-31`).
-- **Tech Stack:** MariaDB / MySQL, Navicat, Google Looker Studio.
+- **Tech Stack:** MariaDB, Navicat, Google Looker Studio.
 - **Repository Structure:**
   - `01_schema.sql` — Normalized relational database schema (6 tables: `pomiary_dobowe`, `stacje`, `miasta`, `pogoda_dobowa`, `stacje_meteo`, `kalendarz`) with primary/foreign keys and performance indexes.
   - `02_views_and_queries.sql` — Analytical view (`v_pomiary_dzienne`) and multi-table SQL queries covering city rankings, anti-smog policy impact, weather/calendar correlations, and peak pollution episodes.
